@@ -1,4 +1,3 @@
 # Introduction
 
-## **Post'hit** 
-est une boutique en ligne de posters personnalisables avec prévisualisation 3D, accessible et très visible. C'est le compromis parfait pour décorer votre environnement.
+**Post'hit** est une boutique en ligne spécialisée dans les posters personnalisables, avec une prévisualisation 3D innovante. Accessible et hautement visible, elle offre une expérience unique de personnalisation et de visualisation. C’est le compromis idéal pour sublimer votre intérieur avec style et originalité.
