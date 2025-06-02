@@ -4,4 +4,4 @@
 
 # Equipe 
 
-[Esteban Houppermans](https://github.com/este0207)
+[Esteban Houppermans](https://github.com/este0207) : Développer Backend/Frontend.
